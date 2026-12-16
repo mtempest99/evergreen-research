@@ -1,0 +1,56 @@
+{
+  "name": "evergreen-research",
+  "version": "0.1.0",
+  "description": "The deterministic core of a deep research agent that keeps its conclusions fresh: source independence (lineage) counting, sufficiency-based stop rules, confidence caps that only lower, read-time freshness and decay, delta updates with a single-source guard, and structural source ranking. Zero dependencies, TypeScript, works with any LLM and any search API (Firecrawl, Tavily, Exa, Brave).",
+  "type": "module",
+  "license": "MIT",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "tsc -p tsconfig.build.json",
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^6.0.0"
+  },
+  "keywords": [
+    "deep-research",
+    "research-agent",
+    "ai-agent",
+    "agents",
+    "llm",
+    "rag",
+    "knowledge-base",
+    "evergreen",
+    "freshness",
+    "stale-data",
+    "source-credibility",
+    "fact-checking",
+    "corroboration",
+    "deduplication",
+    "near-duplicate",
+    "hallucination",
+    "entailment",
+    "firecrawl",
+    "web-search",
+    "ranking",
+    "typescript"
+  ]
+}
